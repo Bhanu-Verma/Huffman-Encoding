@@ -1,0 +1,18 @@
+https://www.geeksforgeeks.org/problems/max-sum-in-sub-arrays0824/0?category
+
+https://leetcode.com/problems/set-matrix-zeroes/submissions/1255873516/
+
+https://www.geeksforgeeks.org/problems/find-missing-and-repeating2512/1
+
+https://leetcode.com/problems/merge-sorted-array/
+
+https://leetcode.com/problems/kth-missing-positive-number/submissions/1258462204/
+
+
+https://www.geeksforgeeks.org/problems/row-with-max-1s0023/1
+(jab rows sorted ho to think of placing a pointer at top right of the matrix isse kya hota hai ki niche jaoge to bdi value aur agr left jaoge to chhoti value)
+
+
+
+https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1
+( must do problem hai) 
